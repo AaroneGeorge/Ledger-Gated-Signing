@@ -1,7 +1,7 @@
 {
   "name": "ledger-agent-stack-demo",
   "version": "1.0.0",
-  "description": "Bare AI-agent demo for the Ledger Agent Stack bounty: an agent proposes a real Solana devnet transfer and a local Ledger (Speculos emulator running the Solana app) gates the signature, then broadcasts and prints a Solscan link. Agents propose, humans sign, Ledger enforces.",
+  "description": "Bare AI-agent demo for the Ledger Agent Stack bounty: an agent proposes a Solana devnet transfer and a local Ledger (Speculos emulator running the Solana app) gates the signature, then broadcasts and prints a Solscan link.",
   "type": "module",
   "scripts": {
     "agent": "node src/agent.cjs",
