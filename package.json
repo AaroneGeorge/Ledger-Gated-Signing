@@ -1,0 +1,20 @@
+{
+  "name": "ledger-agent-stack-demo",
+  "version": "1.0.0",
+  "description": "Bare AI-agent demo for the Ledger Agent Stack bounty: an agent proposes a real Solana devnet transfer and a local Ledger (Speculos emulator running the Solana app) gates the signature, then broadcasts and prints a Solscan link. Agents propose, humans sign, Ledger enforces.",
+  "type": "module",
+  "scripts": {
+    "agent": "node src/agent.cjs",
+    "speculos": "bash scripts/run-speculos.sh",
+    "setup": "bash scripts/setup.sh"
+  },
+  "dependencies": {
+    "@ledgerhq/device-management-kit": "^1.6.0",
+    "@ledgerhq/device-signer-kit-ethereum": "^1.16.0",
+    "@ledgerhq/device-signer-kit-solana": "^1.9.1",
+    "@ledgerhq/device-transport-kit-speculos": "^1.2.1",
+    "@solana/web3.js": "^1.98.4",
+    "ethers": "^6.13.0",
+    "rxjs": "^7.8.1"
+  }
+}
