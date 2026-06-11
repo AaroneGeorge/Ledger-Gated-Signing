@@ -37,6 +37,10 @@ sequenceDiagram
     end
 ```
 
+## Demo
+
+[![Watch the demo](https://img.shields.io/badge/▶-Watch%20Demo-blue?style=for-the-badge)](https://drive.google.com/file/d/1vzO20-H9shDvaXYstri0npQusAo5xiZl/view?usp=sharing)
+
 ## Stack
 - `@ledgerhq/device-management-kit` — device sessions & transport
 - `@ledgerhq/device-transport-kit-speculos` — connects DMK to the local emulator
